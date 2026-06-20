@@ -1,0 +1,16 @@
+[
+  {
+    "id": 101,
+    "nombre": "Crispetas normales",
+    "ingredientes": "con sal",
+    "disponibles": 20,
+    "foto": "https://cdn.inoutdelivery.com/cinecolombia.inoutdelivery.com/sm/1600287608090-Crispeta%20grande.jpg"
+  },
+{
+    "id": 101,
+    "nombre": "crispetas con caramelo",
+    "ingredientes": "caramelo",
+    "disponibles": 40,
+    "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQSYG6d63Bdl_PQ5cUPHO340KDLTGcnd6glg&s"
+  }
+]

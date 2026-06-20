@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style2.css">
+    <title>iniciar sesion</title>
+</head>
+<body>
+    <div class="todo">
+        <header class="header">
+        <div class="logo">
+            <a href="/htmls/index2.html"><img  src="https://cdn.bitrefill.com/content/cn/b_rgb%3A000000%2Cc_pad%2Ch_600%2Cw_1200/v1643910875/cinecolombia.webp" alt="logo de cimnecolombia"></a>
+        </div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="cinealtermnativo.html"><b>cine alternativo</b></a></li>
+                    <li><a href="comida2.html"><b>comida</b></a></li>
+                    <li><a href="/htmls/cineplex.html"><b>multiplex</b></a></li>
+                    <li><a href="registro.html"><b>iniciar sesion</b></a></li>
+                </ul>
+            </nav>
+    </header>
+
+    <main>
+        <section class="texto">
+            <h2>bienvenidos a CineColombia </h2>
+            
+        </section>
+
+        <section class="register">
+            <h3>por favor digita los siguientes datos</h3>
+
+            <form id="loginform">
+                <fieldset>
+                    <legend>ingresa correo electronico</legend>
+                    <label for="correo">correo: </label>
+                    <input type="email" name="correo" id="correo" required placeholder="'ingresa tu correo">
+                </fieldset>
+
+                <fieldset>
+                    <legend>ingresa la contraseña</legend><br>
+                    <label for="contraseña">contraseña </label>
+                    <input type="password" id="contraseña" name="contraseña"  minlength="8" placeholder="ingresa tu contraseña" >
+                    <p class="mensaje">debe ser de 8 digitos</p>
+                </fieldset>
+
+                <button type="submit" class="enviar" id="loginbtn">iniciar sesion</button>
+
+                <div id="resultado" style="text-align: center;"></div>
+                <div id="estado" style="text-align: center;">🔘 Esperando ingreso...</div>
+
+                <p>¿no te has unido?<a href="#">registrate</a></p>
+            </form>
+        </section>
+    </main>
+
+            <footer>
+            <div class="follow">
+            <h2>siguenos en nuestras redes sociales</h2>
+            </div>
+            <br>
+            <div class="redes">
+                <a href="https://www.youtube.com/@elgamerino3563" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://github.com/juandavidperezA" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </footer>
+    </div>
+    <script src="/js/usuario.js"></script>
+    <script src="https://kit.fontawesome.com/151970cc4d.js" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+[
+  {
+    "id": 101,
+    "nombre": "perro tradicional",
+    "ingredientes": "pan, salchicha zenu, cebolla, queso rayado, salsa al gusto",
+    "disponibles": 15,
+    "foto": "https://www.mycolombianrecipes.com/wp-content/uploads/2009/07/perritos-colombianos.jpg"
+  },
+{
+    "id": 101,
+    "nombre": "perro americano",
+    "ingredientes": "pan, salchicha amaericana, queso tajado, huevo de codorniz, salsa al gusto",
+    "disponibles": 5,
+    "foto": "https://media-cdn.tripadvisor.com/media/photo-m/1280/1c/bb/80/6c/perro-americano-de-cuestarica.jpg"
+  },{
+    "id": 101,
+    "nombre": "perro de la casa",
+    "ingredientes": "pan, salchicha americana, carne molida, queso tajado, pedazos de pechuga, salsa al gusto",
+    "disponibles": 40,
+    "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgZes3gwaGtlXnv9Tzw-fPJAvgwaUehbD-zIrU_7f0sxJTHsmSKvjDXBkt&s=10"
+  },{
+    "id": 101,
+    "nombre": "perro especial",
+    "ingredientes": "pan, salchicha jumbo, papas crispy, papas a la francesa,queso tajado, tocineta, salsa al gusto",
+    "disponibles": 23,
+    "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJRv5iacBqSR5Nlk2rCkw3-EaLskws-1vKt_O2tuBIH1e1LHAOROMdv_lk&s=10"
+  }
+]

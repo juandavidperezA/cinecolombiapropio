@@ -1,0 +1,337 @@
+.todo{
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #2b2b2b;
+    
+}
+
+.header{
+    background:#111111;
+    height:90px;
+
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+
+    /*permite separar contenido de los bordes de la pantalla*/
+    padding:0 50px;
+}
+
+.logo{
+    /*lo pone mas manejable y horizontal*/
+    display: flex;
+
+    align-items: center;
+}
+
+/* IMAGEN */
+.logo img{
+    /*lo ancho*/
+    width: 300px;
+    /*lo alto*/
+    height: 80px;
+    display: block;
+
+    margin-left: 20px;
+}
+
+.menu{
+    margin-left: 120px;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+
+.menu ul{
+    display: flex;
+    gap: 130px;
+    list-style: none;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border: 1px solid gray;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.menu img{
+    display: flex;
+    width: 70px;
+    height: 70px;
+}
+
+.opciones ul{ 
+    background-color: #1e1e1e;
+    padding: 20px;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    border: 1px solid black;
+    border-radius: 10px;
+    list-style: none;
+}
+
+.opciones a{
+    cursor: pointer;
+    text-decoration: none;
+    color:white;
+    font-size: 30px;
+}
+
+footer{
+    padding: 20px;
+    background-color: #111111;
+    width: 100%;
+    margin: 30px 0 0;
+    padding: 20px;
+}
+
+.follow{
+    text-align: center;
+    border-radius: 10px ;
+    border: 2px solid black;
+    background-color: #b30000;
+    color: white;
+    justify-content: center;
+    margin: 0 30rem;
+    padding: 10px;
+}
+
+.follow:hover{
+    transform: scale(1.2);
+    background-color: #ff1a1a;
+    transition: 0.3s;
+}
+
+.redes{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+}
+
+.redes a{
+    color: white;
+    margin: 0 15px;
+}
+
+.t1{
+    border: 1px solid black;
+    border-radius: 10px;
+    background: #b30000;
+}
+
+.t2{
+    border: 1px solid black;
+    border-radius: 10px;
+    background: #b30000;
+}
+
+.t3{
+    border: 1px solid black;
+    border-radius: 10px;
+    background: #b30000;
+}
+
+.carte{
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    margin: 55px auto;
+    padding: 10px;
+    background-color: #b30000;
+    color: white;
+}
+
+.list-movie ul{
+    display: grid;
+    grid-template-columns: repeat(3,1fr) ;
+    gap: 20px;
+    list-style: none;
+
+    justify-content: center;
+}
+
+.list-movies ul{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 17px;
+    list-style: none;
+
+    justify-content: center;
+}
+
+.card{
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #1f1f1f;
+    overflow: hidden;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 90%;
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+    object-fit: fill;
+    object-position: top;
+    border-radius: 10px;
+    aspect-ratio: 2/3;
+    border-radius: 10px;
+}
+
+.nombre{
+    padding: 5px;
+    font-size: 40px;
+}
+
+.recomendacion{
+    padding: 10px;
+    font-size: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: #d4af37;
+    color: #111;
+    align-items: flex-end;
+    margin-top: auto;
+}
+
+.card:hover{
+    transform: translateY(-4px) scale(1.1);
+    box-shadow: 0 0 20px black  ;
+    transition: 0.3s;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.card:active{
+    transform: scale(0.7);
+    box-shadow: 0 0 20px black;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.info{
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+@media (max-width: 768px){
+
+    /* HEADER */
+    .header{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .logo img{
+        width: 220px;
+        height: auto;
+    }
+
+    /* MENU */
+
+    .menu{
+    margin-left: 0;
+}
+    .menu ul{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .menu a{
+        font-size: 18px;
+    }
+
+    /* BOTONES OPCIONES */
+    .opciones ul{
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .opciones a{
+        font-size: 22px;
+    }
+
+    /* GRID DE PELICULAS */
+    .list-movie ul,
+    .list-movies ul{
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    /* CARDS */
+    .card{
+        width: 70%;
+        margin: 15px 0;
+    }
+
+    .card img{
+        height: auto;
+        transition: transform 0.3s;
+    }
+
+    .card:hover{
+        transform: scale(1.03);
+    }
+    .card:active{
+        transform: scale(0.9);
+    }
+
+    /* TEXTOS */
+    .nombre{
+        font-size: 28px;
+    }
+
+    .recomendacion{
+        font-size: 16px;
+    }
+
+    /* TITULOS */
+    .carte{
+        width: 220px;
+    }
+
+    /* FOLLOW */
+    .follow{
+        margin: 0 auto;
+        width: 90%;
+    }
+
+    /* REDES */
+    .redes{
+        font-size: 35px;
+        gap: 20px;
+    }
+}

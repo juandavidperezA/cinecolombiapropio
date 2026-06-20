@@ -1,0 +1,28 @@
+[
+  {
+    "id": 101,
+    "nombre": "Coca-cola",
+    "tipo": "bebida azucarada",
+    "disponibles": 20,
+    "foto": "https://mercaldas.vtexassets.com/arquivos/ids/1341291/Gaseosa-COCA-COLA-x400-ml_40586.jpg.jpg?v=638729757891170000"
+  },
+{
+    "id": 101,
+    "nombre": "pepsi",
+    "tipo": "bebida azucarada",
+    "disponibles": 40,
+    "foto": "https://megatiendas.vtexassets.com/arquivos/ids/176177/7702192107675.jpg?v=638834354686630000"
+  },{
+    "id": 101,
+    "nombre": "H2O",
+    "tipo": "bebida azucarada",
+    "disponibles": 10,
+    "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEWLH2VbhzZ8eN3sNJVUE8knCbZUN7vRyAQw&s"
+  },{
+    "id": 101,
+    "nombre": "colombiana",
+    "tipo": "bebida azucarada",
+    "disponibles": 50,
+    "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8CxIuVI-ZXMlJiVo4fk8FrR1OpM8y9pEqg&s"
+  }
+]
