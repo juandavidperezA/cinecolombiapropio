@@ -1,84 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/css/comida.css">
-    <title>comida cineco</title>
+    <link rel="stylesheet" href="../css/comida.css">
+    <title>Comida - Cine Colombia</title>
 </head>
 <body>
-        <div class="todo">
+<div class="todo">
     <header class="header">
         <div class="logo">
-            <a href="/htmls/index2.html"><img src="https://cdn.bitrefill.com/content/cn/b_rgb%3A000000%2Cc_pad%2Ch_600%2Cw_1200/v1643910875/cinecolombia.webp" alt="logo de cimnecolombia" ></a>
+            <a href="index2.html"><img src="https://cdn.bitrefill.com/content/cn/b_rgb%3A000000%2Cc_pad%2Ch_600%2Cw_1200/v1643910875/cinecolombia.webp" alt="logo de Cine Colombia"></a>
         </div>
-            <nav class="menu">
-                <ul>
-                    <li><a href="/htmls/cinealtermnativo.html"><b>cine alternativo</b></a></li>
-                    <li><a href="/htmls/comida2.html"><b>comida</b></a></li>
-                    <li><a href="/htmls/cineplex.html"><b>multiplex</b></a></li>
-                    <li><a href="/htmls/registro.html" target="_parent"><b>iniciar sesion</b></a></li>
-                </ul>
-            </nav>
-    </header>
-
-        <main>
-        <section class="opciones">
-        <nav>
+        <nav class="menu">
             <ul>
-                
-                <li class="t1">
-                    <a href="#bebidas"><b>bebidas</b></a>
-                </li>
-
-                
-                    <li class="t2">
-                        <a href="#perros"><b>perros</b></a>
-                    </li>
-
-                
-                    <li class="t3">
-                        <a href="#crispetas"><b>crispetas</b></a>
-                    </li>
-        
+                <li><a href="cinealtermnativo.html"><b>cine alternativo</b></a></li>
+                <li><a href="comida2.html"><b>comida</b></a></li>
+                <li><a href="cineplex.html"><b>multiplex</b></a></li>
+                <li><a href="registro.html" target="_parent"><b>iniciar sesión</b></a></li>
             </ul>
         </nav>
+    </header>
+
+    <main>
+        <section class="opciones">
+            <nav>
+                <ul>
+                    <li class="t1"><a href="#bebidas"><b>bebidas</b></a></li>
+                    <li class="t2"><a href="#perros"><b>perros</b></a></li>
+                    <li class="t3"><a href="#crispetas"><b>crispetas</b></a></li>
+                </ul>
+            </nav>
         </section>
-        
+
         <section id="bebidas">
             <div class="cards">
-            <button id="btnCarga">cargar bebidas</button>
-            <span id="estado"></span>
+                <button id="btnCarga">cargar bebidas</button>
+                <span id="estado"></span>
             </div>
-
-                <div id="contenedorbebidas" class="grid-bebidas"></div>
-
-    <div id="error" class="mensaje-error oculto"></div>
-        
-
-            <section id="perros">
-            <div class="cards">
-            <button id="btnCargaperros">cargar perros</button>
-            <span id="estadoperros"></span>
-            </div>
-
-                <div id="contenedorperros" class="grid-perros"></div>
-
-    <div id="errorperros" class="mensaje-error oculto"></div>
-       
- 
-            <section id="crispetas">
-            <div class="cards">
-            <button id="btnCargacrispetas">cargar crispetas</button>
-            <span id="estadocrispeta"></span>
-            </div>
-
-                <div id="contenedorcrispetas" class="grid-crispetas"></div>
-
-    <div id="errorcrispetas" class="mensaje-error oculto"></div>
+            <div id="contenedorbebidas" class="grid-bebidas"></div>
+            <div id="error" class="mensaje-error oculto"></div>
         </section>
-        </main>
-        </div>
-    <script src="/js/comida.js"></script>
+
+        <section id="perros">
+            <div class="cards">
+                <button id="btnCargaperros">cargar perros</button>
+                <span id="estadoperros"></span>
+            </div>
+            <div id="contenedorperros" class="grid-perros"></div>
+            <div id="errorperros" class="mensaje-error oculto"></div>
+        </section>
+
+        <section id="crispetas">
+            <div class="cards">
+                <button id="btnCargacrispetas">cargar crispetas</button>
+                <span id="estadocrispeta"></span>
+            </div>
+            <div id="contenedorcrispetas" class="grid-crispetas"></div>
+            <div id="errorcrispetas" class="mensaje-error oculto"></div>
+        </section>
+    </main>
+</div>
+<script src="../js/comida.js"></script>
 </body>
 </html>
